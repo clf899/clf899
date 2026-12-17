@@ -1,0 +1,4 @@
+interface:
+  display_name: "小红书教材图解"
+  short_description: "从文章、教材和文档提取可核实的要点，生成适合手机阅读的小红书图文与配文"
+  default_prompt: "用 $xhs-source-cards 将这份资料整理为有出处、带实际案例的小红书图文。"
